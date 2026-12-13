@@ -20,3 +20,4 @@ numexpr
 langchain_huggingface
 gevent
 gradio
+ddgs
